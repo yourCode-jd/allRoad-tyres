@@ -1,0 +1,7 @@
+.elevation-sm {
+    box-shadow: var(--shadow-sm);
+}
+
+.elevation-md {
+    box-shadow: var(--shadow-md);
+}

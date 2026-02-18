@@ -1,0 +1,18 @@
+h1 {
+    font-size: var(--fs-3xl);
+    font-weight: var(--fw-bold);
+}
+
+h2 {
+    font-size: var(--fs-2xl);
+    font-weight: var(--fw-semibold);
+}
+
+h3 {
+    font-size: var(--fs-xl);
+}
+
+p {
+    font-size: var(--fs-md);
+    color: var(--color-text-secondary);
+}

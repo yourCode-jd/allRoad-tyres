@@ -1,0 +1,5 @@
+.slider {
+    display: flex;
+    overflow-x: auto;
+    gap: var(--space-4);
+}

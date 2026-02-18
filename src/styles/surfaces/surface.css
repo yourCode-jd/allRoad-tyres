@@ -1,0 +1,4 @@
+.surface {
+    background: var(--color-bg-surface);
+    border-radius: var(--radius-md);
+}

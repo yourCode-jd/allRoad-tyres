@@ -1,0 +1,7 @@
+.badge {
+    padding: 4px 10px;
+    border-radius: var(--radius-pill);
+    font-size: var(--fs-sm);
+    background: var(--color-primary-500);
+    color: var(--color-white);
+}

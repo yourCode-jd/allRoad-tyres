@@ -1,0 +1,9 @@
+.icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: var(--color-primary-500);
+    color: var(--color-white);
+    display: grid;
+    place-items: center;
+}

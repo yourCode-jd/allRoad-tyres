@@ -1,0 +1,7 @@
+.interaction-active {
+    pointer-events: auto;
+}
+
+.interaction-inactive {
+    pointer-events: none;
+}
