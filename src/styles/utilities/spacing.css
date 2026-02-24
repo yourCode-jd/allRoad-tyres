@@ -2,6 +2,10 @@
     margin-top: var(--space-4);
 }
 
+.mr-4 {
+    margin-right: var(--space-4);
+}
+
 .mb-6 {
     margin-bottom: var(--space-6);
 }

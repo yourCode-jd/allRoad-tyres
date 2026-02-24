@@ -1,0 +1,26 @@
+.topbar {
+    width: 100%;
+    background: var(--color-primary-500, #0b66b3);
+    color: var(--color-white, #fff);
+    box-shadow: inset 0 -1px rgba(0, 0, 0, 0.12);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 var(--space-5, 20px);
+    height: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: var(--fs-sm, 13px);
+    line-height: 1;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.text {
+    display: inline-block;
+    text-align: center;
+}

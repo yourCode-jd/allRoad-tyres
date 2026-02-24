@@ -1,0 +1,52 @@
+.header {
+    width: 100%;
+    background: var(--surface-default, var(--color-bg-surface, #fff));
+    border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+    box-sizing: border-box;
+}
+
+.inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: var(--space-4, 16px) var(--space-5, 20px);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+}
+
+.title {
+    margin: 0;
+    font-size: var(--fs-xl, 28px);
+    font-weight: var(--fw-extrabold, 800);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    display: flex;
+    align-items: baseline;
+}
+
+.partAll {
+    color: var(--color-text, #000);
+}
+
+.partRoad {
+    color: var(--color-primary-500, #0b66b3);
+    margin: 0 6px;
+}
+
+.partTyres {
+    color: var(--color-text, #000);
+    font-weight: var(--fw-semibold, 700);
+    font-size: calc(var(--fs-xl, 28px) * 0.9);
+}
+
+/* Nav placeholder - NavMenu.module.css will provide specifics, keep minimal fallback */
+.nav {
+    display: flex;
+    gap: var(--space-4, 16px);
+    align-items: center;
+}
